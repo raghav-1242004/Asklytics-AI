@@ -3,9 +3,12 @@ import { createRoot } from "react-dom/client";
 import axios from "axios";
 import "./style.css";
 
-const API =
+const API = (
   import.meta.env.VITE_API_BASE ||
-  (import.meta.env.PROD ? "https://asklytics-ai.onrender.com" : "http://127.0.0.1:8000");
+  (import.meta.env.PROD
+    ? "https://asklytics-ai.onrender.com"
+    : "http://127.0.0.1:8000")
+).replace(/\/+$/, "");
 
 class AppErrorBoundary extends React.Component {
   constructor(props) {
