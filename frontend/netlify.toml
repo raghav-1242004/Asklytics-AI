@@ -1,0 +1,4 @@
+[build.environment]
+  # VITE_API_BASE is the public backend URL the browser calls directly.
+  # Vite inlines it into the client bundle by design, so it is not a secret.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_API_BASE"
