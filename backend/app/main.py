@@ -10,6 +10,7 @@ from sklearn.ensemble import GradientBoostingRegressor, RandomForestRegressor
 from sklearn.metrics import mean_absolute_error
 
 app = FastAPI(title="Asklytics AI", version="5.5.0")
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
