@@ -1,0 +1,151 @@
+event_id,event_name,event_category,department,registration_date,attendance,feedback_score
+EVT-1001,Spring Alumni Meet 2025,Alumni Meet,Computer Science,2025-01-22,414,3.61
+EVT-1002,Leadership Cultural Fest 2025,Cultural Fest,Biotechnology,2025-03-03,381,4.47
+EVT-1003,Spring Tech Symposium 2025,Tech Symposium,Business Admin,2025-08-14,51,3.16
+EVT-1004,Innovation Cultural Fest 2025,Cultural Fest,Business Admin,2025-01-23,322,3.47
+EVT-1005,Inter-College Alumni Meet 2025,Alumni Meet,Business Admin,2025-08-12,147,3.93
+EVT-1006,Innovation Hackathon 2025,Hackathon,Data Science,2025-01-13,423,4.59
+EVT-1007,Future of Career Fair 2025,Career Fair,Electrical Eng,2025-06-01,114,3.5
+EVT-1008,Future of Sports Meet 2025,Sports Meet,Computer Science,2025-02-26,229,3.28
+EVT-1009,National Sports Meet 2025,Sports Meet,Business Admin,2025-05-25,448,3.18
+EVT-1010,Future of Academic Workshop 2025,Academic Workshop,Computer Science,2025-07-22,75,4.12
+EVT-1011,Annual Alumni Meet 2025,Alumni Meet,Business Admin,2025-07-14,330,3.46
+EVT-1012,Annual Tech Symposium 2025,Tech Symposium,Biotechnology,2025-05-06,430,3.64
+EVT-1013,Innovation Hackathon 2025,Hackathon,Mechanical Eng,2025-03-02,229,3.61
+EVT-1014,Innovation Hackathon 2025,Hackathon,Electrical Eng,2025-04-03,224,3.76
+EVT-1015,Leadership Sports Meet 2025,Sports Meet,Biotechnology,2025-02-15,346,4.27
+EVT-1016,Innovation Alumni Meet 2025,Alumni Meet,Mechanical Eng,2025-04-03,271,3.8
+EVT-1017,Future of Alumni Meet 2025,Alumni Meet,Business Admin,2025-05-02,385,3.7
+EVT-1018,National Hackathon 2025,Hackathon,Computer Science,2025-05-07,51,4.59
+EVT-1019,Inter-College Sports Meet 2025,Sports Meet,Computer Science,2025-04-28,325,4.72
+EVT-1020,Innovation Cultural Fest 2025,Cultural Fest,Biotechnology,2025-09-22,237,4.74
+EVT-1021,Leadership Career Fair 2025,Career Fair,Mechanical Eng,2025-05-25,106,3.56
+EVT-1022,National Academic Workshop 2025,Academic Workshop,Electrical Eng,2025-11-05,254,4.76
+EVT-1023,Future of Sports Meet 2025,Sports Meet,Mechanical Eng,2025-03-21,295,4.01
+EVT-1024,Future of Tech Symposium 2025,Tech Symposium,Data Science,2025-03-07,113,4.26
+EVT-1025,National Alumni Meet 2025,Alumni Meet,Civil Eng,2025-02-11,232,3.81
+EVT-1026,Annual Academic Workshop 2025,Academic Workshop,Electrical Eng,2025-10-20,40,4.36
+EVT-1027,Annual Alumni Meet 2025,Alumni Meet,Business Admin,2025-05-26,428,4.29
+EVT-1028,Innovation Sports Meet 2025,Sports Meet,Civil Eng,2025-03-31,267,3.11
+EVT-1029,Annual Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-09-23,425,3.43
+EVT-1030,Spring Hackathon 2025,Hackathon,Biotechnology,2025-06-11,362,4.04
+EVT-1031,Leadership Cultural Fest 2025,Cultural Fest,Electrical Eng,2025-04-02,311,4.86
+EVT-1032,Inter-College Tech Symposium 2025,Tech Symposium,Business Admin,2025-06-24,285,3.14
+EVT-1033,Leadership Hackathon 2025,Hackathon,Data Science,2025-06-16,157,3.21
+EVT-1034,Leadership Tech Symposium 2025,Tech Symposium,Computer Science,2025-09-15,70,4.91
+EVT-1035,Leadership Hackathon 2025,Hackathon,Mechanical Eng,2025-03-16,372,3.98
+EVT-1036,Spring Cultural Fest 2025,Cultural Fest,Electrical Eng,2025-10-07,345,3.88
+EVT-1037,Innovation Academic Workshop 2025,Academic Workshop,Data Science,2025-04-22,400,3.68
+EVT-1038,Spring Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-08-22,299,3.94
+EVT-1039,Spring Cultural Fest 2025,Cultural Fest,Computer Science,2025-07-02,45,4.19
+EVT-1040,Annual Academic Workshop 2025,Academic Workshop,Mechanical Eng,2025-01-13,71,4.41
+EVT-1041,Spring Cultural Fest 2025,Cultural Fest,Computer Science,2025-01-26,204,3.23
+EVT-1042,Innovation Sports Meet 2025,Sports Meet,Biotechnology,2025-09-15,144,4.1
+EVT-1043,Future of Academic Workshop 2025,Academic Workshop,Business Admin,2025-09-09,159,4.55
+EVT-1044,Inter-College Career Fair 2025,Career Fair,Mechanical Eng,2025-02-27,84,4.32
+EVT-1045,Innovation Career Fair 2025,Career Fair,Civil Eng,2025-09-06,408,3.2
+EVT-1046,Future of Alumni Meet 2025,Alumni Meet,Computer Science,2025-02-10,241,4.45
+EVT-1047,National Hackathon 2025,Hackathon,Computer Science,2025-05-17,133,3.45
+EVT-1048,Future of Cultural Fest 2025,Cultural Fest,Civil Eng,2025-04-13,177,3.96
+EVT-1049,Leadership Tech Symposium 2025,Tech Symposium,Civil Eng,2025-10-18,85,3.19
+EVT-1050,Spring Hackathon 2025,Hackathon,Computer Science,2025-02-26,420,4.67
+EVT-1051,Annual Career Fair 2025,Career Fair,Civil Eng,2025-09-13,144,4.7
+EVT-1052,Future of Cultural Fest 2025,Cultural Fest,Civil Eng,2025-01-11,234,3.59
+EVT-1053,Innovation Hackathon 2025,Hackathon,Civil Eng,2025-06-05,251,4.39
+EVT-1054,Spring Hackathon 2025,Hackathon,Business Admin,2025-09-16,114,3.45
+EVT-1055,Annual Tech Symposium 2025,Tech Symposium,Business Admin,2025-10-14,66,4.48
+EVT-1056,Leadership Tech Symposium 2025,Tech Symposium,Business Admin,2025-09-11,292,4.8
+EVT-1057,Annual Cultural Fest 2025,Cultural Fest,Computer Science,2025-09-27,76,4.67
+EVT-1058,Leadership Academic Workshop 2025,Academic Workshop,Computer Science,2025-05-10,241,3.32
+EVT-1059,Innovation Cultural Fest 2025,Cultural Fest,Business Admin,2025-01-30,352,3.25
+EVT-1060,Spring Academic Workshop 2025,Academic Workshop,Business Admin,2025-10-04,196,4.83
+EVT-1061,Spring Alumni Meet 2025,Alumni Meet,Biotechnology,2025-06-19,157,3.59
+EVT-1062,Future of Alumni Meet 2025,Alumni Meet,Biotechnology,2025-06-12,269,3.68
+EVT-1063,Annual Tech Symposium 2025,Tech Symposium,Computer Science,2025-09-01,353,4.95
+EVT-1064,Inter-College Tech Symposium 2025,Tech Symposium,Business Admin,2025-04-29,294,3.59
+EVT-1065,Future of Tech Symposium 2025,Tech Symposium,Mechanical Eng,2025-07-18,180,3.39
+EVT-1066,Future of Academic Workshop 2025,Academic Workshop,Biotechnology,2025-06-13,348,4.92
+EVT-1067,Inter-College Alumni Meet 2025,Alumni Meet,Business Admin,2025-01-14,376,4.61
+EVT-1068,Annual Alumni Meet 2025,Alumni Meet,Computer Science,2025-03-19,170,3.31
+EVT-1069,Spring Alumni Meet 2025,Alumni Meet,Business Admin,2025-03-30,174,3.62
+EVT-1070,Inter-College Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-04-24,386,4.27
+EVT-1071,National Academic Workshop 2025,Academic Workshop,Civil Eng,2025-05-18,61,3.27
+EVT-1072,Spring Hackathon 2025,Hackathon,Electrical Eng,2025-02-01,36,3.72
+EVT-1073,Innovation Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-04-02,414,3.92
+EVT-1074,Innovation Career Fair 2025,Career Fair,Business Admin,2025-01-14,92,3.24
+EVT-1075,Spring Cultural Fest 2025,Cultural Fest,Business Admin,2025-01-28,224,4.18
+EVT-1076,Future of Career Fair 2025,Career Fair,Mechanical Eng,2025-01-31,192,3.77
+EVT-1077,Innovation Hackathon 2025,Hackathon,Computer Science,2025-07-12,142,4.36
+EVT-1078,Innovation Tech Symposium 2025,Tech Symposium,Electrical Eng,2025-10-23,243,4.9
+EVT-1079,National Cultural Fest 2025,Cultural Fest,Mechanical Eng,2025-04-03,444,4.6
+EVT-1080,Future of Tech Symposium 2025,Tech Symposium,Mechanical Eng,2025-06-29,435,4.82
+EVT-1081,Innovation Alumni Meet 2025,Alumni Meet,Data Science,2025-05-17,171,3.39
+EVT-1082,Future of Tech Symposium 2025,Tech Symposium,Civil Eng,2025-01-29,275,3.51
+EVT-1083,Spring Career Fair 2025,Career Fair,Electrical Eng,2025-06-15,442,4.71
+EVT-1084,Future of Tech Symposium 2025,Tech Symposium,Biotechnology,2025-04-18,239,3.71
+EVT-1085,National Tech Symposium 2025,Tech Symposium,Data Science,2025-06-01,214,4.29
+EVT-1086,Annual Alumni Meet 2025,Alumni Meet,Data Science,2025-10-11,204,4.84
+EVT-1087,Leadership Sports Meet 2025,Sports Meet,Mechanical Eng,2025-11-03,170,3.17
+EVT-1088,Leadership Career Fair 2025,Career Fair,Electrical Eng,2025-06-19,258,4.22
+EVT-1089,Innovation Tech Symposium 2025,Tech Symposium,Civil Eng,2025-11-01,132,3.57
+EVT-1090,Innovation Career Fair 2025,Career Fair,Computer Science,2025-10-03,447,4.1
+EVT-1091,Innovation Alumni Meet 2025,Alumni Meet,Biotechnology,2025-04-20,221,3.9
+EVT-1092,Innovation Sports Meet 2025,Sports Meet,Business Admin,2025-06-19,374,4.67
+EVT-1093,National Sports Meet 2025,Sports Meet,Business Admin,2025-06-17,376,3.86
+EVT-1094,Innovation Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-10-20,100,3.45
+EVT-1095,National Career Fair 2025,Career Fair,Biotechnology,2025-04-09,350,4.15
+EVT-1096,National Academic Workshop 2025,Academic Workshop,Data Science,2025-01-10,190,3.63
+EVT-1097,Innovation Hackathon 2025,Hackathon,Business Admin,2025-06-23,273,3.92
+EVT-1098,Future of Cultural Fest 2025,Cultural Fest,Business Admin,2025-09-09,441,4.77
+EVT-1099,Innovation Alumni Meet 2025,Alumni Meet,Mechanical Eng,2025-02-22,180,4.05
+EVT-1100,Inter-College Academic Workshop 2025,Academic Workshop,Electrical Eng,2025-02-26,419,3.53
+EVT-1101,Spring Cultural Fest 2025,Cultural Fest,Data Science,2025-04-21,110,3.15
+EVT-1102,Innovation Career Fair 2025,Career Fair,Business Admin,2025-02-16,268,3.87
+EVT-1103,Spring Academic Workshop 2025,Academic Workshop,Mechanical Eng,2025-07-25,288,3.84
+EVT-1104,Annual Alumni Meet 2025,Alumni Meet,Biotechnology,2025-01-12,419,4.69
+EVT-1105,Innovation Hackathon 2025,Hackathon,Civil Eng,2025-05-02,125,4.59
+EVT-1106,Future of Academic Workshop 2025,Academic Workshop,Civil Eng,2025-02-04,320,3.56
+EVT-1107,Leadership Tech Symposium 2025,Tech Symposium,Civil Eng,2025-03-19,445,3.96
+EVT-1108,Leadership Academic Workshop 2025,Academic Workshop,Business Admin,2025-06-21,421,4.75
+EVT-1109,Leadership Hackathon 2025,Hackathon,Biotechnology,2025-09-25,253,4.64
+EVT-1110,Spring Career Fair 2025,Career Fair,Mechanical Eng,2025-09-10,265,3.58
+EVT-1111,National Hackathon 2025,Hackathon,Biotechnology,2025-05-31,427,4.54
+EVT-1112,Inter-College Alumni Meet 2025,Alumni Meet,Mechanical Eng,2025-05-30,260,3.24
+EVT-1113,Annual Cultural Fest 2025,Cultural Fest,Electrical Eng,2025-06-30,198,4.75
+EVT-1114,Innovation Cultural Fest 2025,Cultural Fest,Mechanical Eng,2025-05-08,231,4.38
+EVT-1115,National Cultural Fest 2025,Cultural Fest,Computer Science,2025-08-10,243,3.71
+EVT-1116,Future of Career Fair 2025,Career Fair,Computer Science,2025-04-25,250,3.82
+EVT-1117,National Academic Workshop 2025,Academic Workshop,Biotechnology,2025-01-20,426,4.17
+EVT-1118,Future of Tech Symposium 2025,Tech Symposium,Electrical Eng,2025-06-11,420,3.82
+EVT-1119,Spring Career Fair 2025,Career Fair,Business Admin,2025-10-16,444,4.22
+EVT-1120,National Career Fair 2025,Career Fair,Mechanical Eng,2025-05-29,258,4.0
+EVT-1121,National Sports Meet 2025,Sports Meet,Biotechnology,2025-08-05,405,3.41
+EVT-1122,Leadership Cultural Fest 2025,Cultural Fest,Business Admin,2025-10-10,48,4.78
+EVT-1123,Spring Academic Workshop 2025,Academic Workshop,Biotechnology,2025-01-23,77,4.29
+EVT-1124,Inter-College Hackathon 2025,Hackathon,Civil Eng,2025-04-13,60,3.58
+EVT-1125,National Cultural Fest 2025,Cultural Fest,Civil Eng,2025-06-26,207,4.51
+EVT-1126,National Sports Meet 2025,Sports Meet,Data Science,2025-08-13,164,4.64
+EVT-1127,Inter-College Tech Symposium 2025,Tech Symposium,Biotechnology,2025-10-13,61,4.95
+EVT-1128,Annual Cultural Fest 2025,Cultural Fest,Biotechnology,2025-02-14,434,4.87
+EVT-1129,Leadership Hackathon 2025,Hackathon,Computer Science,2025-05-16,137,4.65
+EVT-1130,Leadership Cultural Fest 2025,Cultural Fest,Mechanical Eng,2025-03-15,277,4.34
+EVT-1131,Leadership Cultural Fest 2025,Cultural Fest,Civil Eng,2025-05-21,427,3.78
+EVT-1132,Inter-College Academic Workshop 2025,Academic Workshop,Biotechnology,2025-03-09,433,4.62
+EVT-1133,National Tech Symposium 2025,Tech Symposium,Business Admin,2025-01-23,194,4.17
+EVT-1134,Future of Career Fair 2025,Career Fair,Biotechnology,2025-04-21,73,4.2
+EVT-1135,Future of Alumni Meet 2025,Alumni Meet,Mechanical Eng,2025-03-03,391,4.53
+EVT-1136,Future of Alumni Meet 2025,Alumni Meet,Business Admin,2025-03-12,442,4.92
+EVT-1137,Annual Tech Symposium 2025,Tech Symposium,Electrical Eng,2025-10-09,254,4.32
+EVT-1138,Future of Academic Workshop 2025,Academic Workshop,Biotechnology,2025-07-03,41,4.67
+EVT-1139,Future of Career Fair 2025,Career Fair,Computer Science,2025-08-19,220,4.28
+EVT-1140,Leadership Career Fair 2025,Career Fair,Biotechnology,2025-03-29,257,3.43
+EVT-1141,National Alumni Meet 2025,Alumni Meet,Electrical Eng,2025-10-12,431,3.99
+EVT-1142,Future of Hackathon 2025,Hackathon,Biotechnology,2025-05-27,200,4.68
+EVT-1143,Leadership Tech Symposium 2025,Tech Symposium,Electrical Eng,2025-08-28,159,4.49
+EVT-1144,Future of Academic Workshop 2025,Academic Workshop,Biotechnology,2025-07-23,207,3.15
+EVT-1145,Inter-College Sports Meet 2025,Sports Meet,Mechanical Eng,2025-09-16,143,3.76
+EVT-1146,Spring Sports Meet 2025,Sports Meet,Electrical Eng,2025-05-31,319,3.12
+EVT-1147,Spring Tech Symposium 2025,Tech Symposium,Mechanical Eng,2025-08-06,285,4.13
+EVT-1148,Annual Alumni Meet 2025,Alumni Meet,Civil Eng,2025-09-18,264,4.57
+EVT-1149,Innovation Sports Meet 2025,Sports Meet,Mechanical Eng,2025-08-05,389,3.55
+EVT-1150,National Academic Workshop 2025,Academic Workshop,Electrical Eng,2025-09-09,318,4.08

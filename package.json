@@ -1,0 +1,10 @@
+{
+  "name": "asklytics-ai",
+  "version": "5.5.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node run.js",
+    "start": "node run.js"
+  }
+}

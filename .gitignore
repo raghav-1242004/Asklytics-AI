@@ -1,0 +1,54 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# ─── Node / Frontend ──────────────────────────────────────────────────────────
+node_modules/
+dist/
+build/
+frontend/dist/
+frontend/node_modules/
+package-lock.json
+
+# ─── Editors & OS ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ─── SECRETS — Never commit these ────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+backend/.env
+frontend/.env
+
+# ─── Streamlit secrets (use Streamlit Cloud Secrets Manager instead) ──────────
+.streamlit/secrets.toml
+
+# ─── Logs & temp files ────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+logs/
+
+# ─── API keys / credentials (extra safety net) ───────────────────────────────
+secrets.toml
+secrets.json
+credentials.json
+service_account.json
+backend/.venv/
+*.pyc
